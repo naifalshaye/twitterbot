@@ -2,6 +2,8 @@
 
 # Twitter Bot 1.1
 
+> **Not supported anymore.** This project is no longer maintained. It is built on Twitter's API v1.1, which X has replaced with a paid API, so it no longer works.
+
 An open source Laravel PHP application for Twitter data automation, crawler and archiving also to interactions with other users.
 
 ## Features and Services:
